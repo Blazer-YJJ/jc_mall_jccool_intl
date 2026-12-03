@@ -1,17 +1,103 @@
-/*
- * AURELIS ATELIER — International Edition
- *
- * Design direction: American editorial luxury, not a generic “international”
- * template. Bone-white typography, acid green signals, black negative space,
- * chrome details and deliberately oversized type. The merchant edits one
- * component tree; language changes copy only.
- */
 
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,700&family=Instrument+Serif:ital@0;1&display=swap');
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url("./assets/fonts/dm-sans-var-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url("./assets/fonts/dm-sans-var-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "DM Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("./assets/fonts/dm-mono-400-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "DM Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("./assets/fonts/dm-mono-400-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Instrument Serif";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("./assets/fonts/instrument-serif-400-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Instrument Serif";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("./assets/fonts/instrument-serif-400-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Instrument Serif";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("./assets/fonts/instrument-serif-400-italic-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Instrument Serif";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("./assets/fonts/instrument-serif-400-italic-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
 
 body {
   margin: 0;
   background: #0a0a0a;
+}
+
+.intl-boot {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  padding: 32px;
+  color: #f1efe8;
+  background:
+    radial-gradient(circle at 76% 18%, rgba(215, 255, 56, .11), transparent 28rem),
+    #0a0a0a;
+  text-align: center;
+}
+
+.intl-boot__mark {
+  display: grid;
+  gap: 14px;
+  place-items: center;
+  letter-spacing: .22em;
+}
+
+.intl-boot__mark strong {
+  font: 400 clamp(34px, 7vw, 82px)/.92 "Instrument Serif", Georgia, serif;
+  letter-spacing: -.025em;
+}
+
+.intl-boot__mark span {
+  color: #d7ff38;
+  font: 400 9px/1.4 "DM Mono", ui-monospace, monospace;
+  letter-spacing: .24em;
 }
 
 body .site[data-site-edition="intl"] {
@@ -93,7 +179,13 @@ body .site[data-site-edition="intl"] button {
   font-family: var(--wt-sans);
 }
 
-/* ===== Header: fashion masthead + hard utility bar ===== */
+body .site[data-site-edition="intl"] .hdr-search-btn,
+body .site[data-site-edition="intl"] .hdr-searchbar-btn {
+  color: #090909;
+  border-color: #d7ff38;
+  background: #d7ff38;
+}
+
 body .site[data-site-edition="intl"] .hdr-spacer {
   --hdr-h: 86px;
   background: #0a0a0a;
@@ -267,13 +359,17 @@ body .site[data-site-edition="intl"] .hdr-searchbar-input {
   color: #f1efe8;
 }
 
-body .site[data-site-edition="intl"] .hdr-searchbar-btn {
+body .site[data-site-edition="intl"] .hdr-searchbar .hdr-searchbar-btn {
   border-color: #d7ff38;
   background: #d7ff38;
   color: #090909;
 }
 
-/* ===== Hero: campaign cover, split type, acid index rail ===== */
+body .site[data-site-edition="intl"] .hdr .hdr-search-btn {
+  background: #d7ff38;
+  color: #090909;
+}
+
 body .site[data-site-edition="intl"] [data-block-name="heroBanner"] {
   margin-bottom: 0 !important;
 }
@@ -461,7 +557,6 @@ body .site[data-site-edition="intl"] .hero-progress {
   background: #d7ff38;
 }
 
-/* ===== Editorial section rhythm ===== */
 body .site[data-site-edition="intl"] .sec-head,
 body .site[data-site-edition="intl"] .feature-strip,
 body .site[data-site-edition="intl"] .brand-story,
@@ -514,7 +609,6 @@ body .site[data-site-edition="intl"] [data-block-name="promoBanner"] .blk-inner 
   display: none;
 }
 
-/* Service strip */
 body .site[data-site-edition="intl"] .feat {
   margin: 0 0 -1px !important;
   border-top: 1px solid rgba(241, 239, 232, .2);
@@ -556,7 +650,6 @@ body .site[data-site-edition="intl"] .feat .feat-txt span {
   font-size: 11px;
 }
 
-/* Product cards: fashion contact sheet, no soft ecommerce pills */
 body .site[data-site-edition="intl"] .card:not(.card-row) {
   border: 1px solid rgba(241, 239, 232, .14);
   background: #11110f;
@@ -614,6 +707,59 @@ body .site[data-site-edition="intl"] .card:not(.card-row) .price-old {
   color: #6f6d66;
 }
 
+body .site[data-site-edition="intl"] .gallery-main {
+  border-color: var(--c-line);
+  border-radius: 0;
+  background: #151513;
+}
+
+body .site[data-site-edition="intl"] .price-panel {
+  margin-block: 28px;
+  padding: 18px 0;
+  border: 0;
+  border-block: 1px solid var(--c-line);
+  border-radius: 0;
+  background: transparent;
+}
+
+body .site[data-site-edition="intl"] .price-panel .price {
+  color: #d7ff38;
+  font-family: var(--wt-mono);
+  font-size: clamp(17px, 2vw, 24px);
+  font-weight: 400;
+  letter-spacing: .08em;
+}
+
+body .site[data-site-edition="intl"] .spec-item {
+  border-color: var(--c-line);
+  border-radius: 0;
+  background: #11110f;
+  color: var(--c-text);
+}
+
+body .site[data-site-edition="intl"] .spec-item.on {
+  border-color: #d7ff38;
+  background: #d7ff38;
+  color: #090909;
+}
+
+body .site[data-site-edition="intl"] .actions .btn {
+  border-radius: 0;
+}
+
+body .site[data-site-edition="intl"] .service {
+  color: #9f9d95;
+  font-family: var(--wt-mono);
+  font-size: 9px;
+  letter-spacing: .08em;
+}
+
+body .site[data-site-edition="intl"] .detail-card {
+  border-color: var(--c-line);
+  border-radius: 0;
+  background: #11110f;
+}
+
 body .site[data-site-edition="intl"] .card:not(.card-row) .tag {
   border: 1px solid rgba(241, 239, 232, .18);
   border-radius: 0;
@@ -629,7 +775,6 @@ body .site[data-site-edition="intl"] .grid {
   gap: clamp(12px, 1.8vw, 26px);
 }
 
-/* Lookbook + galleries */
 body .site[data-site-edition="intl"] .lookbook-card {
   background: #141412;
 }
@@ -658,7 +803,6 @@ body .site[data-site-edition="intl"] .lookbook-copy i {
   border-color: #d7ff38;
 }
 
-/* Brand story */
 body .site[data-site-edition="intl"] .story-brand .sec-title,
 body .site[data-site-edition="intl"] .brand-copy h2 {
   color: #f1efe8;
@@ -680,7 +824,6 @@ body .site[data-site-edition="intl"] .brand-story .brand-mark {
   color: #d7ff38;
 }
 
-/* Horizontal showcase */
 body .site[data-site-edition="intl"] .horizontal-showcase {
   background: #11110f;
 }
@@ -691,7 +834,6 @@ body .site[data-site-edition="intl"] .horizontal-showcase .showcase-caption stro
   text-transform: uppercase;
 }
 
-/* Press wall */
 body .site[data-site-edition="intl"] .press-wall {
   background: #d7ff38;
   color: #090909;
@@ -708,7 +850,6 @@ body .site[data-site-edition="intl"] .press-wall .sec-title {
   font-size: clamp(24px, 4vw, 58px);
 }
 
-/* Journal */
 body .site[data-site-edition="intl"] .journal-card {
   border-top: 1px solid rgba(241, 239, 232, .24);
 }
@@ -725,7 +866,6 @@ body .site[data-site-edition="intl"] .journal-card:hover h3 {
   color: #d7ff38;
 }
 
-/* CTA + appointment */
 body .site[data-site-edition="intl"] .appointment,
 body .site[data-site-edition="intl"] [data-block-name="appointmentBooking"] > section,
 body .site[data-site-edition="intl"] .promo {
@@ -765,7 +905,6 @@ body .site[data-site-edition="intl"] .btn-outline {
   text-transform: uppercase;
 }
 
-/* Forms and account pages: crisp, monochrome, minimal chrome */
 body .site[data-site-edition="intl"] input,
 body .site[data-site-edition="intl"] textarea,
 body .site[data-site-edition="intl"] select {
@@ -780,7 +919,6 @@ body .site[data-site-edition="intl"] .site-main > .product-detail {
   padding-inline: clamp(18px, 4vw, 64px) !important;
 }
 
-/* Footer */
 body .site[data-site-edition="intl"] .ftr {
   padding-top: clamp(64px, 9vw, 140px);
   background:
@@ -832,7 +970,6 @@ body .site[data-site-edition="intl"] .ftr-bottom {
   text-transform: uppercase;
 }
 
-/* Floating tools */
 body .site[data-site-edition="intl"] .float button,
 body .site[data-site-edition="intl"] .float a {
   border-radius: 0;
@@ -847,7 +984,6 @@ body .site[data-site-edition="intl"] .float a:hover {
   color: #090909;
 }
 
-/* Empty / fallback */
 body .site[data-site-edition="intl"] .site-empty {
   min-height: 60vh;
   display: grid;
