@@ -1,4 +1,4 @@
-# AURELIS ATELIER · 国际独立站
+# International Atelier · 国际独立站
 
 面向海外顾客的独立品牌展示与私享预约站，使用现有 Node 后端与同一套商品数据。
 
@@ -37,7 +37,7 @@ npm run dev
 
 ## 视觉
 
-品牌方向为美式编辑式奢华：`AURELIS ATELIER / WEAR THE UNEXPECTED`。核心视觉令牌：
+品牌方向为美式编辑式奢华：`INTERNATIONAL ATELIER / WEAR THE UNEXPECTED`。核心视觉令牌：
 
 - 黑曜石 `#0A0A0A`
 - 骨白 `#F1EFE8`
